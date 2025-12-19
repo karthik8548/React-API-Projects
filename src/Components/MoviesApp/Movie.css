@@ -1,0 +1,90 @@
+.movie-container{
+    border: none;
+    box-shadow: 1px 1px 8px black;
+    border-radius: 10px;
+    width: 60%;
+    margin:4vh auto;
+    background-color: lightgray;
+
+    & h1{
+        text-align: center;
+        background: lightslategrey;
+        color: white;
+        border-radius: 10px;
+        
+    }
+    & .movie-searchBar{
+
+        & input{
+            display: block;
+            margin: auto;
+            margin-top: 30px;
+            width: 280px;
+            height: 60px;
+            text-indent: 10px;
+            border-radius: 10px;
+            font-size: 22px;
+            border: none;
+            outline: none;
+            box-shadow: inset 1px 1px 8px black;
+        }
+        & input:hover{
+            box-shadow: 1px 1px 10px black;
+        }
+        & button{
+            display: block;
+            margin: auto;
+            width: 100px;
+            margin: 2vh auto;
+            height: 40px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 1px 1px 10px black;
+            font-size: 21px;
+            transition: .3s;
+        }
+        & button:hover{
+            background: blue;
+            color: white;
+            transform: scale(1.1);
+            transition: .3s;
+            cursor: pointer;
+        }
+        & button:active{
+            background: greenyellow;
+            color: black;
+        }
+    }
+    .movie-result{
+        & h2{
+            text-align: center;
+            padding: 1vh 0;
+            font-size: 45px;
+            text-shadow: 4px 2px 3px darkslategrey;
+        }
+        & img{
+            display: block;
+            margin: 1vh auto;
+            box-shadow: 1px 1px 9px gray;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            width: 310px;
+            height: 400px;
+            transition: .3s;
+        }
+        & img:hover{
+            transform: scale(1.1);
+            transition: .4s;
+        }
+        & p{
+            text-align:center;
+            padding: 2px 0;
+            font-size: 22px;
+
+            & b{
+                color: crimson;
+                text-decoration: underline;
+            }
+        }
+    }
+}
